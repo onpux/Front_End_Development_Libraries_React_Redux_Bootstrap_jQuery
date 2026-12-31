@@ -16,3 +16,19 @@ This project showcases modern front-end development using the most popular JavaS
 ---
 
 Perfect for learning, teaching, and demonstrating front-end development concepts. You can adapt and expand these projects to fit your own ideas and requirements.
+
+## Security and verification
+
+All external runtime assets use exact package versions, SRI digests, and
+`crossorigin="anonymous"`. React and ReactDOM are pinned to `18.3.1`; Redux and
+React-Redux remain on `4.2.1` and `8.1.3`. The page uses demo data and does not
+send user input to a service.
+
+Run the static asset-markup checks with:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+These checks verify URLs and integrity attributes only; they do not exercise
+React rendering, user interactions, or browser console behavior.
